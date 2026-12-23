@@ -1,0 +1,20 @@
+# Secrets - never commit
+tokens.txt
+**/tokens.txt
+*.jks
+*.keystore
+keystore-pass.txt
+links.txt
+.env
+
+# Runtime data
+*.db
+__pycache__/
+
+# Android build output
+.gradle/
+build/
+app/build/
+local.properties
+*.apk
+*.aab

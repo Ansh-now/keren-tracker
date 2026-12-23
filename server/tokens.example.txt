@@ -1,0 +1,6 @@
+# Copy this file to tokens.txt and replace every value with a long random token.
+# Generate one with:  python3 -c "import secrets; print(secrets.token_urlsafe(32))"
+# Never commit tokens.txt to git.
+REPORT_TOKEN=CHANGE_ME_long_random_value
+VIEW_TOKEN=CHANGE_ME_long_random_value
+STATUS_TOKEN=CHANGE_ME_long_random_value

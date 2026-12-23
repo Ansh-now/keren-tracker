@@ -24,11 +24,11 @@ I built this tracker with AI help and used it on a solo trip — family
 followed my live location the whole way. Watch the story:
 
 <p align="center">
-  <a href="https://youtu.be/diMa5ZDLsDQ">
-    <img src="https://img.youtube.com/vi/diMa5ZDLsDQ/maxresdefault.jpg" alt="A Day with Muse & My KEREN Tracker — Ghaziabad Vlog" width="640">
+  <a href="https://youtu.be/ClHh5kPIRBM">
+    <img src="https://img.youtube.com/vi/ClHh5kPIRBM/maxresdefault.jpg" alt="A Day with Muse & My KEREN Tracker — Ghaziabad Vlog" width="640">
   </a>
   <br>
-  <a href="https://youtu.be/diMa5ZDLsDQ"><b>▶ A Day with Muse &amp; My KEREN Tracker | Ghaziabad Vlog</b></a>
+  <a href="https://youtu.be/ClHh5kPIRBM"><b>▶ A Day with Muse &amp; My KEREN Tracker | Ghaziabad Vlog</b></a>
 </p>
 
 ## Why I built it

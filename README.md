@@ -201,6 +201,46 @@ Sign the APK with your own keystore before installing it on a phone
 (Android Studio: *Build → Generate Signed App Bundle / APK*). Keep your
 keystore and its password out of git — `.gitignore` already excludes them.
 
+### Installing the APK: Play Protect will warn you — here is why
+
+This app is **not on the Google Play Store**, so you install the APK
+directly (sideloading). When you do, Google Play Protect will very
+likely block or warn about the install, for two honest reasons:
+
+1. **Unknown source / unknown developer.** Play Protect trusts apps
+   from the Play Store. An APK you built and signed yourself is not in
+   Google's database, so Android treats it as unrecognised.
+2. **Sensitive permissions.** The app asks for background location
+   ("Allow all the time") and optionally SMS — exactly the permissions
+   spyware abuses. Play Protect is right to be suspicious of any app
+   asking for them outside the Play Store.
+
+That warning does not mean this app is malware — the full source code
+is in this repository, and you built the APK from it yourself. But
+never take that on faith from any project, including this one: read
+the code (it is small), or give it to your AI agent to audit first.
+
+To install your own build:
+
+1. Copy the APK to the phone and tap it.
+2. If Android says installs from this source are blocked, allow
+   **Install unknown apps** for your file manager/browser
+   (*Settings → Apps → Special access → Install unknown apps*).
+3. If Play Protect blocks it ("Blocked by Play Protect" /
+   "Unsafe app blocked"), tap **More details → Install anyway** if
+   shown. On some phones there is no "Install anyway" until you
+   temporarily turn Play Protect scanning off:
+   *Play Store → profile icon → Play Protect → ⚙️ Settings →
+   turn off "Scan apps with Play Protect"*, install the APK, then
+   **turn Play Protect back on immediately**.
+4. Grant permissions inside the app: Location → **Allow all the
+   time**, Notifications, and SMS only if you use the SMS trigger.
+
+⚠️ Turn Play Protect back on after installing, and only ever do this
+for APKs you built yourself from source you have checked. Disabling
+Play Protect for random APKs from the internet is how phones get
+compromised.
+
 ## 3. Set up the app
 
 Open the app and tap the **?** (Tips) button at the top right for the same
